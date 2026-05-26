@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Portfolio</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+      color:#333;
+    }
+
+    header{
+      background:#222;
+      color:white;
+      padding:20px 0;
+      text-align:center;
+    }
+
+    nav{
+      margin-top:10px;
+    }
+
+    nav a{
+      color:white;
+      text-decoration:none;
+      margin:0 15px;
+      font-size:18px;
+    }
+
+    .hero{
+      height:80vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      flex-direction:column;
+      background:linear-gradient(to right, #4facfe, #00f2fe);
+      color:white;
+      text-align:center;
+    }
+
+    .hero h1{
+      font-size:50px;
+    }
+
+    .hero p{
+      font-size:20px;
+      margin-top:10px;
+    }
+
+    section{
+      padding:50px 20px;
+      text-align:center;
+    }
+
+    .about, .projects, .contact{
+      background:white;
+      margin:20px;
+      border-radius:10px;
+      padding:30px;
+      box-shadow:0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .project-card{
+      background:#eee;
+      padding:20px;
+      margin-top:15px;
+      border-radius:8px;
+    }
+
+    footer{
+      background:#222;
+      color:white;
+      text-align:center;
+      padding:15px;
+      margin-top:20px;
+    }
+
+    button{
+      margin-top:20px;
+      padding:10px 20px;
+      border:none;
+      background:#222;
+      color:white;
+      border-radius:5px;
+      cursor:pointer;
+    }
+
+    button:hover{
+      background:#444;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>My Portfolio</h1>
+
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Hello, I'm Anshul</h1>
+    <p>Web Developer | Student | Designer</p>
+
+    <button>Hire Me</button>
+  </div>
+
+  <section id="about">
+    <div class="about">
+      <h2>About Me</h2>
+      <br>
+      <p>
+        I am a beginner web developer learning HTML and CSS.
+        I love creating simple and beautiful websites.
+      </p>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="projects">
+      <h2>My Projects</h2>
+
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>A simple personal portfolio website.</p>
+      </div>
+
+      <div class="project-card">
+        <h3>Calculator</h3>
+        <p>A basic calculator using HTML, CSS and JavaScript.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2>Contact Me</h2>
+      <br>
+      <p>Email: anshul@example.com</p>
+      <p>Phone: +91 9876543210</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 My Portfolio | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
